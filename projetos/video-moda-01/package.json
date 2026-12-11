@@ -1,0 +1,12 @@
+{
+  "name": "achado-moda-01",
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.514",
+    "@remotion/google-fonts": "4.0.514",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.514"
+  },
+  "devDependencies": { "@types/react": "19.2.7", "typescript": "5.9.3" }
+}
