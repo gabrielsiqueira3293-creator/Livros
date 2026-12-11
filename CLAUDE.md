@@ -19,4 +19,5 @@
 - Feito: plano dos canais, estrutura dos perfis, plano de viralização, livros mais vendidos, perfis de referência.
 - Pausado: `projetos/video-moda-01` (Remotion, arara com 3 camisetas, preço e "tá no carrinho laranja"; faltam fotos
   reais em `public/produto/`, efeitos sonoros e render).
-- Próximo: confirmar nomes/@, criar contas, calendário de janeiro do canal de livros.
+- Prioridade atual (decisão da pessoa): **chegar a 1k seguidores primeiro, venda depois.** Seguir `estrategia/plano-1k-seguidores.md`.
+- Próximo: criar a conta, produzir os 21 vídeos da semana 1.
