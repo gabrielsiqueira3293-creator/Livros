@@ -15,7 +15,7 @@ monetizados como afiliado do TikTok Shop e com infoproduto.
 | `estrategia/plano-canais-dark.md` | Plano dos 2 canais: posicionamento, pilares, estrutura do vídeo, 15 ganchos, o que vender |
 | `estrategia/estrutura-perfis.md` | Nome, bio, identidade visual, destaques, fixados, primeiros 9 posts, rotina |
 | `estrategia/plano-viralizar.md` | Regras de viralização, formatos que estão estourando, teste de 14 dias |
-| `estrategia/plano-1k-seguidores.md` | **Prioridade atual.** Plano só de crescimento até 1 mil seguidores: 3 formatos, 4 semanas, vídeo por vídeo |
+| `estrategia/plano-1k-seguidores.md` | **Prioridade atual.** Crescer até 1 mil seguidores com edits e motion de figuras históricas: 3 formatos, 4 semanas, vídeo por vídeo |
 | `canal-livros/livros-mais-vendidos.md` | Livros que mais vendem no nicho e a história que leva a cada um |
 | `pesquisas/perfis-referencia.md` | Perfis e vídeos reais de referência, com números |
 | `projetos/video-moda-01/` | Projeto Remotion do 1º vídeo de moda (pausado) |

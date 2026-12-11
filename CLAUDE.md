@@ -19,5 +19,5 @@
 - Feito: plano dos canais, estrutura dos perfis, plano de viralização, livros mais vendidos, perfis de referência.
 - Pausado: `projetos/video-moda-01` (Remotion, arara com 3 camisetas, preço e "tá no carrinho laranja"; faltam fotos
   reais em `public/produto/`, efeitos sonoros e render).
-- Prioridade atual (decisão da pessoa): **chegar a 1k seguidores primeiro, venda depois.** Seguir `estrategia/plano-1k-seguidores.md`.
+- Prioridade atual (decisão da pessoa): **chegar a 1k seguidores primeiro com edits e motion de figuras históricas; livros e venda depois.** Seguir `estrategia/plano-1k-seguidores.md`. Sem cena de filme: pinturas e estátuas de domínio público, IA e motion.
 - Próximo: criar a conta, produzir os 21 vídeos da semana 1.

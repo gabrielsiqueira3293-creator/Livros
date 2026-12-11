@@ -1,150 +1,145 @@
-# Plano 1k: só crescer (canal de livros)
+# Plano 1k: edits e motion de figuras históricas
 
-**Objetivo único: 1.000 seguidores no TikTok.** Nada de venda, carrinho ou link por enquanto. Vender fica para depois do 1k.
-Todo vídeo é feito para uma coisa: **a pessoa ver, entrar no perfil e seguir.**
+**Objetivo único: 1.000 seguidores no TikTok.** Nada de venda, link ou livro por enquanto.
+O perfil cresce com **edits e motion de grandes figuras da história**. Depois do 1k, as mesmas figuras levam aos livros
+("o que Napoleão lia", "o livro que Alexandre dormia com ele"). Por isso o nome **O Que Eles Liam** continua servindo.
 
-Período: **sáb 12/12/2026 a dom 10/01/2027** (4 semanas de postagem). Meta de referência por semana:
+Período: **sáb 12/12/2026 a dom 10/01/2027**. Metas de referência (para decidir o que mudar, não garantia):
 
 | Semana | Datas | Meta acumulada |
 |---|---|---|
-| 1 | 14 a 20/12 | 100 seguidores (fase de teste: normal crescer pouco) |
+| 1 | 14 a 20/12 | 100 |
 | 2 | 21 a 27/12 | 300 |
-| 3 | 28/12 a 03/01 | 600 (virada do ano: a melhor semana do nicho) |
+| 3 | 28/12 a 03/01 | 600 |
 | 4 | 04 a 10/01 | **1.000** |
 
-As metas são referência para decidir o que mudar, não promessa. Um único vídeo de 100 mil+ views pode pular etapas.
+---
+
+## Por que dá certo (vídeos reais, últimos 30 dias)
+
+| Perfil | Seguidores | Vídeo | Views | Salvamentos |
+|---|---|---|---|---|
+| @rantio4 | 161 mil | "A conquista de Napoleão" (61 s) | 807 mil | 19 mil |
+| @ancient.ideal | **714** | Alexandre, o Grande (23 s, fatos curtos na tela) | **329 mil** | 12,6 mil |
+| @focsy.vfx | 37 mil | Napoleão x Mehmed x Alexandre (16 s, "Montagem Diosa slowed") | 351 mil | 9,7 mil |
+| @jokesz52 | 4,5 mil | Napoleão e o czar Alexandre em **animação** (Alight Motion, 21 s) | 241 mil | 23 mil |
+| @vlx.jr | 47 mil | Batalha de Leipzig (46 s, em espanhol) | 145 mil | 5,1 mil |
+| @ptolemy322 | 20 mil | Alexandre (20 s) | 140 mil | 5 mil |
+
+**O que isso mostra:**
+- **Conta minúscula também estoura.** Um perfil com 714 seguidores fez 329 mil views.
+- **Edit é curto:** 15 a 25 s, cortes na batida e música slowed/montagem.
+- **Comparação gera comentário:** "quem foi o maior?" puxa discussão.
+- **Quase ninguém faz isso em português.** Os que estouram são em inglês, francês, espanhol e russo. Em PT-BR o espaço está livre, e figura brasileira (D. Pedro II, Santos Dumont, Caxias) quase ninguém faz.
 
 ---
 
-## Por que esse plano funciona (dados reais, dez/2026)
+## Regra de ouro: sem cena de filme
 
-- Perfis dark de livros crescem por **volume + 1 vídeo que estoura**. @unfold.livros posta 1 a 2 por dia; a maioria fica perto de 1 mil views, mas "Estoicismo" fez 1,1 mi e "O poder da mente" 587 mil.
-- O formato que mais estoura é **lista de livros com clima sombrio + música slowed/phonk**.
-- **Série** é o que mais vira seguidor: quem gosta da parte 1 segue para ver a parte 2.
+A maioria dos edits gringos usa trechos de filmes (o "Napoleão" de 2023, séries). **Nós não**: isso derruba o vídeo e pode dar strike na conta.
+Usamos material nosso ou livre:
+- **Pinturas e estátuas antigas** (domínio público), por exemplo "Napoleão cruzando os Alpes" de David, bustos romanos e mapas antigos, animadas em motion com profundidade, zoom e luz.
+- **Cenas geradas com IA** (batalhas, retratos, cidades da época), fiéis à época.
+- **Motion:** mapas que se expandem, linhas de tempo, números que contam, texto na batida.
 
----
-
-## Antes de postar (sáb 12 e dom 13/12)
-
-1. Criar a conta (ver `estrutura-perfis.md`): nome, @, foto, bio.
-2. **Bio voltada para seguir**, sem link: "Histórias e livros de quem virou a melhor versão de si 📖 Um vídeo novo todo dia". A frase "todo dia" dá motivo para seguir.
-3. Aquecer: 30 minutos por dia assistindo, curtindo e salvando booktok, estoicismo e desenvolvimento pessoal. Seguir uns 10 perfis do nicho. **Não postar.**
-4. Deixar prontos **os 21 vídeos da semana 1** (ver a lista abaixo). Gravar e editar em lote no fim de semana.
+É também o que diferencia o perfil: motion bem feito no lugar de corte de filme.
 
 ---
 
-## Os 3 formatos (todos sem venda)
+## Os 3 formatos
 
-| Formato | Duração | O que é | Por que |
+| Formato | Duração | Como é | Por dia |
 |---|---|---|---|
-| **A · Lista sombria** | 30 a 40 s | Título no topo, 5 a 7 capas entrando na batida, uma frase curta por livro, grão e luz de vela, música slowed/phonk | O que mais estoura no nicho |
-| **B · Frase edit** | 8 a 15 s | Uma frase forte (estátua, pergaminho ou cena em motion) + nome de quem disse. Termina igual começa (loop) | Rápido de fazer e muito salvo e compartilhado |
-| **C · História** | 40 a 55 s | Narração: a grande pessoa, a virada, a lição. Fecha com "parte 2 amanhã" quando der | É o que faz seguir, pela série e pela identidade do canal |
+| **A · Edit** | 15 a 25 s | Uma figura, cortes na batida, flashes e zoom nas pinturas/IA. Na tela, 3 ou 4 fatos curtos: "Rei aos 20. Invicto em batalha. Morto aos 32." Música slowed/montagem em alta | 2 |
+| **B · Duelo** | 15 a 20 s | Duas ou três figuras lado a lado, com números (batalhas, território, idade). Termina com "Quem foi maior? 👇" | 1 a cada 2 dias, alternando com A |
+| **C · História em motion** | 40 a 55 s | Narração: a virada da vida da figura, contada com mapa animado e cenas de IA. Fecha com "parte 2 amanhã" quando der | 1 |
 
-**Final de todo vídeo (2 s):** "Segue para a parte 2" ou "Um vídeo novo todo dia". Nunca "compre" nem "link na bio".
+**Final de todo vídeo:** "Segue para a próxima lenda" ou "Amanhã: [nome]". Nada de link nem de "compre".
+
+**Bio para esta fase:** "As lendas da história em 30 segundos ⚔️ Uma nova todo dia".
 
 ---
 
-## Rotina de postagem
+## Rotina
 
 **3 vídeos por dia**, sempre nos mesmos horários:
 
 | Horário | Formato |
 |---|---|
-| 7h | A · Lista |
-| 12h | B · Frase |
+| 7h | A · Edit |
+| 12h | A · Edit ou B · Duelo (dia sim, dia não) |
 | 20h | C · História |
 
-Se der para fazer mais, adicione um 4º às 17h repetindo o formato que estiver indo melhor.
-
 **Todo dia (15 min):**
-- Responder todos os comentários. A melhor pergunta vira um vídeo de resposta no dia seguinte.
-- Comentar algo inteligente nos vídeos recentes de 5 perfis grandes do nicho (booktok, estoicismo, desenvolvimento pessoal). Comentário bom em vídeo grande leva gente ao perfil.
+- Responder os comentários, principalmente as brigas de "quem foi maior". A melhor vira o próximo duelo.
+- Comentar nos vídeos recentes de 5 perfis grandes de história e edit.
 
-**Instagram:** o mesmo vídeo vai para os Reels, exportado do original e sem marca d'água do TikTok.
+**Instagram:** os mesmos vídeos nos Reels, exportados do original.
+
+**Para dar conta do volume:** um molde de edit (troca imagens, fatos e música) e um molde de duelo. Cada vídeo novo sai em minutos.
 
 ---
 
 ## Semana 1 · Teste (14 a 20/12): 21 vídeos
 
-| Dia | 7h · Lista | 12h · Frase | 20h · História |
+| Dia | 7h · Edit | 12h · Edit ou Duelo | 20h · História |
 |---|---|---|---|
-| Seg 14 | 7 livros que vão mudar sua mente | "Você tem poder sobre sua mente, não sobre os acontecimentos." (Marco Aurélio) | O imperador que escrevia um diário que nunca quis publicar |
-| Ter 15 | Livros de estoicismo para começar | "Não são as coisas que nos perturbam, mas a opinião que temos delas." (Epicteto) | O escravo que virou o filósofo mais lido de Roma |
-| Qua 16 | Livros de psicologia que todo homem devia ler | "Sofremos mais na imaginação do que na realidade." (Sêneca) | Viktor Frankl: o que o campo de concentração ensinou sobre sentido |
-| Qui 17 | Livros sobre disciplina | "A disciplina é a ponte entre metas e conquistas." (Jim Rohn) | Benjamin Franklin e a tabela das 13 virtudes |
-| Sex 18 | Livros que os ricos leem | "Não é que temos pouco tempo, é que perdemos muito." (Sêneca) | O homem que leu tudo antes de investir: os hábitos de leitura de Warren Buffett |
-| Sáb 19 | Livros sombrios sobre a natureza humana | "É melhor ser temido do que amado, se não se pode ser os dois." (Maquiavel) | Maquiavel escreveu O Príncipe no exílio, tentando voltar ao poder |
-| Dom 20 | Livros para ler antes dos 30 | "A melhor vingança é não ser como quem te fez mal." (Marco Aurélio) | James Clear: o acidente que o fez escrever sobre hábitos |
+| Seg 14 | Alexandre, o Grande | Napoleão | O garoto que domou um cavalo que ninguém conseguia montar (Alexandre e Bucéfalo) |
+| Ter 15 | Júlio César | **Duelo:** Alexandre x Napoleão | Napoleão: de cadete pobre da Córsega a imperador |
+| Qua 16 | Gengis Khan | Leônidas e os 300 | O dia em que piratas sequestraram Júlio César, e ele prometeu crucificá-los |
+| Qui 17 | Aníbal | **Duelo:** César x Aníbal | Aníbal atravessou os Alpes com elefantes |
+| Sex 18 | Marco Aurélio | Mehmed II, o Conquistador | Marco Aurélio: o imperador que escrevia para si mesmo na guerra |
+| Sáb 19 | Miyamoto Musashi | **Duelo:** Gengis Khan x Alexandre | Musashi: mais de 60 duelos, nenhuma derrota (segundo a tradição) |
+| Dom 20 | D. Pedro II | Santos Dumont | D. Pedro II: o imperador brasileiro que falava vários idiomas e conhecia Graham Bell |
 
-**Domingo 20/12 à noite: primeira decisão** (ver "Regras de decisão").
+**Domingo 20/12 à noite:** ver quais figuras e qual formato trouxeram mais seguidores (regras abaixo).
 
 ## Semana 2 · Dobrar no que funciona (21 a 27/12)
+- **70%** no formato e no tipo de figura que mais trouxeram seguidores: conquistadores, filósofos ou brasileiros.
+- **30%** testando: Saladino, Spartacus, Joana d'Arc, Cleópatra, Tesla, Da Vinci, Duque de Caxias, Carlos Magno.
+- Toda figura que estourar ganha **parte 2** (outra fase da vida) e entra em duelos.
+- **Natal:** "A trégua de Natal de 1914" (história real da Primeira Guerra), ótima para o formato C.
 
-- **70% dos vídeos** no formato e nos temas que mais trouxeram seguidores na semana 1. Cada tema vencedor ganha **parte 2 e parte 3**.
-- **30%** testando temas novos:
-  - "Livros proibidos de parar de ler"
-  - "O que Marco Aurélio faria no seu lugar"
-  - "Coisas que um homem estoico não faz"
-  - "Livros que explicam por que você procrastina"
-- **Natal (24 e 25/12):** 1 vídeo leve por dia: "O livro para dar de presente a quem você ama" (lista) e "A lição de Natal de Dickens" (história).
-- **Sex 25 a dom 27:** gravar em lote a semana 3 e os **10 primeiros dias da série**.
-
-## Semana 3 · Virada do ano (28/12 a 03/01): a semana mais forte
-
-Todo mundo está pensando em "2027 vai ser diferente". Todos os vídeos falam com isso:
-
-| Dia | Destaque |
-|---|---|
-| 28 a 31/12 | "Livros para você não desistir das metas de 2027" · "A rotina das 5h dos grandes" · "O que Sêneca diria sobre suas resoluções" · "Os 3 livros que eu leria se quisesse mudar em 2027" |
-| **Sex 01/01** | **Estreia da série "30 dias para a melhor versão: Dia 1"** (formato C, 40 s). Fixar no perfil |
-| 02 e 03/01 | Dia 2 e Dia 3 da série + listas vencedoras |
-
-**A série:** um hábito por dia, contado pela história de alguém que o praticava. Ex.: Dia 1 "acordar cedo", Dia 2 "escrever um diário" (Marco Aurélio), Dia 3 "ler 10 páginas", Dia 4 "jejum de reclamação" (Sêneca). Termina sempre com "Amanhã: Dia X. Segue para não perder."
+## Semana 3 · Virada do ano (28/12 a 03/01)
+- Tema "recomeço": "Napoleão voltou do exílio com 1.000 homens e retomou a França", "César cruzou o Rubicão", "Lendas que começaram do zero".
+- **01/01:** estreia da série **"30 lendas em 30 dias"**, uma figura por dia, numerada (Lenda 1/30). Série numerada faz seguir para não perder a próxima. Fixar no perfil.
 
 ## Semana 4 · Fechar o 1k (04 a 10/01)
-
-- **Série todo dia às 20h** (é o vídeo principal).
-- Às 7h e às 12h, os formatos que mais trouxeram seguidores até aqui.
-- Responder em vídeo as perguntas da série ("como manter o hábito?").
-- Se um vídeo estourar, fixar e fazer 2 vídeos de continuação no mesmo dia.
+- A série todo dia às 20h.
+- Às 7h e às 12h, só as figuras e os formatos vencedores.
+- Duelos com as figuras mais pedidas nos comentários.
 
 ---
 
-## Fixados no perfil (troque conforme os resultados)
+## Fixados no perfil
+1. O vídeo que trouxe **mais seguidores** (não necessariamente o de mais views).
+2. O melhor duelo.
+3. A partir de 01/01: Lenda 1/30.
 
-1. O vídeo com **mais seguidores ganhos** (não necessariamente o de mais views).
-2. A melhor lista.
-3. A partir de 01/01: **Dia 1 da série**.
-
-Quem entra no perfil precisa entender em 3 segundos: "esse perfil posta todo dia sobre livros e grandes histórias".
+Quem entra no perfil precisa entender em 3 segundos: "lendas da história, uma por dia, com edit bonito".
 
 ---
 
 ## Regras de decisão
 
-**O número que importa:** seguidores ganhos por vídeo, e não só views. Anote os dois na planilha.
+**O número que importa:** seguidores ganhos por vídeo (aparece nas estatísticas de cada vídeo).
 
 | Situação | O que fazer |
 |---|---|
-| Vídeo passou de **2× a média** de views do perfil | Parte 2 em até 24 h + mesmo formato com outro tema + fixar |
+| Vídeo passou de **2× a média** de views | Parte 2 da mesma figura em até 24 h + colocar ela num duelo + fixar |
 | Vídeo passou de **10 mil views** | Parte 2 no mesmo dia + responder todos os comentários dele |
-| Um formato ficou **abaixo da média 5 vezes seguidas** | Trocar o formato no horário dele pelo vencedor |
-| Domingo 20/12 com **menos de 50 seguidores** | Encurtar tudo (listas de 25 s, histórias de 40 s), trocar as músicas para as mais usadas da semana no nicho, ganchos mais fortes nos 2 primeiros segundos |
-| Domingo 27/12 com **menos de 150** | Testar 2 formatos novos: POV ("POV: você leu Meditações aos 20") e "coisas que…" (lista falada rápida) |
-| Bateu **1.000** | Parar e voltar para o plano de venda (afiliado, vitrine, livros) |
+| Um tipo de figura ficou **abaixo da média 5 vezes seguidas** | Trocar pelo tipo vencedor |
+| Dom 20/12 com **menos de 50 seguidores** | Edits mais curtos (12 a 18 s), música da trend da semana, fato mais chocante no 1º segundo |
+| Dom 27/12 com **menos de 150** | Testar o trend "this generation is so…" em versão PT e edits com legenda em inglês, para alcançar o público de fora |
+| Bateu **1.000** | Voltar para o plano de livros e venda |
 
 ## Planilha (uma linha por vídeo)
-
-data · horário · formato · tema · views em 24 h · % até o fim · salvamentos · compartilhamentos · **seguidores ganhos**
-
-O TikTok mostra quantos seguidores cada vídeo trouxe nas estatísticas do próprio vídeo, depois de alguns dias.
+data · horário · formato · figura · música · views em 24 h · % até o fim · salvamentos · comentários · **seguidores ganhos**
 
 ---
 
-## O que NÃO fazer nesta fase
-- Não colocar link, carrinho, "compre" ou vitrine.
-- Não apagar vídeo que flopou. Ele pode pegar dias depois, e apagar atrapalha a conta.
-- Não comprar seguidor nem usar "segue que eu sigo". Isso estraga o público e o alcance.
-- Não ficar dias sem postar. Constância conta mais que perfeição.
-- Não ler trechos longos de livro nem usar cena de filme. Frase atribuída a alguém só se for verdadeira (confira antes).
+## Cuidados
+- **Fato histórico conferido** antes de postar. O público de história corrige nos comentários, e errar queima o perfil. Quando a história for lenda ou tradição, diga isso.
+- Sem cena de filme ou série, sem foto com direitos de agência. Pintura antiga, estátua, mapa antigo e IA são o caminho seguro.
+- Sem glorificar crimes nem ódio: figura polêmica entra com contexto, não como ídolo.
+- Não apagar vídeo que flopou. Não comprar seguidor.
